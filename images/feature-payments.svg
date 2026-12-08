@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Glowing payment network with a secure card terminal and transaction flow lines">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#1B3366"/><stop offset="1" stop-color="#070B18"/></radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="0.6" stop-color="#1E3A6E"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+    <linearGradient id="fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="480" rx="18" fill="url(#bg)"/>
+  <rect x="190" y="120" width="260" height="160" rx="16" fill="url(#card)" opacity="0.95" transform="rotate(-8 320 200)" filter="url(#glow)"/>
+  <rect x="220" y="160" width="50" height="36" rx="6" fill="#F1F5F9" fill-opacity="0.7" transform="rotate(-8 320 200)"/>
+  <rect x="220" y="230" width="140" height="10" rx="4" fill="#F1F5F9" fill-opacity="0.5" transform="rotate(-8 320 200)"/>
+  <rect x="220" y="250" width="90" height="8" rx="4" fill="#F1F5F9" fill-opacity="0.35" transform="rotate(-8 320 200)"/>
+  <g fill="none" stroke="url(#fl)" stroke-width="2.4" stroke-linecap="round" filter="url(#glow)">
+    <path d="M70 380 C160 360 200 330 240 320"/>
+    <path d="M570 110 C500 140 460 170 420 190"/>
+    <path d="M120 120 C180 150 200 180 220 200"/>
+  </g>
+  <g filter="url(#glow)" fill="#22D3EE"><circle cx="70" cy="380" r="5"/><circle cx="570" cy="110" r="5"/><circle cx="120" cy="120" r="4"/></g>
+  <rect x="440" y="300" width="150" height="110" rx="12" fill="#101B32" fill-opacity="0.95" stroke="#253552"/>
+  <rect x="456" y="318" width="60" height="8" rx="4" fill="#22C55E"/>
+  <text x="456" y="368" font-size="22" font-weight="700" fill="#F1F5F9">PKR 2.4M</text>
+</svg>

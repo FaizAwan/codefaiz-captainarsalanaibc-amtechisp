@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Multi-tenant platform: several isolated isometric workspaces connected to one central cloud core">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="80%"><stop offset="0" stop-color="#1B3366"/><stop offset="1" stop-color="#070B18"/></radialGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E3A6E"/><stop offset="1" stop-color="#14213D"/></linearGradient>
+    <linearGradient id="fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="480" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#fl)" stroke-width="2" filter="url(#glow)" opacity="0.85">
+    <path d="M320 240 L120 130"/><path d="M320 240 L520 130"/><path d="M320 240 L120 360"/><path d="M320 240 L520 360"/>
+  </g>
+  <g>
+    <polygon points="80,140 140,110 200,140 140,170" fill="url(#t)" stroke="#253552"/>
+    <polygon points="80,140 140,170 140,220 80,190" fill="#101B32" stroke="#253552"/>
+    <polygon points="140,170 200,140 200,190 140,220" fill="#14213D" stroke="#253552"/>
+    <polygon points="460,140 520,110 580,140 520,170" fill="url(#t)" stroke="#253552"/>
+    <polygon points="460,140 520,170 520,220 460,190" fill="#101B32" stroke="#253552"/>
+    <polygon points="520,170 580,140 580,190 520,220" fill="#14213D" stroke="#253552"/>
+    <polygon points="80,360 140,330 200,360 140,390" fill="url(#t)" stroke="#253552"/>
+    <polygon points="80,360 140,390 140,440 80,410" fill="#101B32" stroke="#253552"/>
+    <polygon points="140,390 200,360 200,410 140,440" fill="#14213D" stroke="#253552"/>
+    <polygon points="460,360 520,330 580,360 520,390" fill="url(#t)" stroke="#253552"/>
+    <polygon points="460,360 520,390 520,440 460,410" fill="#101B32" stroke="#253552"/>
+    <polygon points="520,390 580,360 580,410 520,440" fill="#14213D" stroke="#253552"/>
+  </g>
+  <polygon points="250,190 320,160 390,190 390,260 320,290 250,260" fill="#0B1426" stroke="#3B82F6" stroke-opacity="0.7" filter="url(#glow)"/>
+  <circle cx="320" cy="225" r="12" fill="#22D3EE" filter="url(#glow)"/>
+</svg>

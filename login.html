@@ -17,6 +17,18 @@
 <body>
   <a class="skip-link" href="#login-form">Skip to sign in</a>
   <main class="auth-page">
+    <section class="auth-visual" aria-label="ISP Suite overview">
+      <img class="auth-visual__art" src="images/auth-network-bg.svg" alt="" width="960" height="1080" aria-hidden="true">
+      <div class="auth-visual__content">
+        <a href="index.html" style="display:inline-flex;align-items:center;gap:var(--space-2);font-weight:800;color:var(--color-text);margin-bottom:var(--space-6)">
+          <img src="images/logo.svg" alt="" width="36" height="36"> ISP Suite
+        </a>
+        <h2>Your whole ISP, one secure login.</h2>
+        <p class="muted">Subscribers, billing, payments and complaints for every role in one workspace.</p>
+      </div>
+    </section>
+
+    <section class="auth-panel">
     <section class="auth-card" aria-labelledby="login-h">
       <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--color-secondary);margin-bottom:var(--space-4)">
         <img src="images/logo.svg" alt="" width="28" height="28"> ISP Suite
@@ -58,6 +70,7 @@
       </div>
 
       <p style="margin-top:var(--space-4);font-size:var(--font-size-sm)">New ISP? <a href="signup.html">Create a business workspace</a></p>
+    </section>
     </section>
   </main>
   <script src="js/seed.js"></script>

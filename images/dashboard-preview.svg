@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="ISP management dashboard preview with stat cards, revenue analytics, subscriber distribution and expired connections">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="ISP SaaS dashboard preview with KPI cards, revenue area chart, subscriber status donut and expiry alerts">
   <defs>
     <linearGradient id="rev" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#3B82F6"/>
       <stop offset="1" stop-color="#22D3EE"/>
     </linearGradient>
     <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.32"/>
       <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
@@ -17,10 +17,14 @@
       <stop offset="0.5" stop-color="#22D3EE"/>
       <stop offset="1" stop-color="#A855F7"/>
     </linearGradient>
+    <radialGradient id="glowBg" cx="80%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <!-- window -->
   <rect width="1200" height="640" rx="18" fill="#0B1224"/>
+  <rect width="1200" height="640" rx="18" fill="url(#glowBg)"/>
   <rect x="0" y="0" width="200" height="640" rx="18" fill="#080F20"/>
   <rect x="180" y="0" width="20" height="640" fill="#080F20"/>
 
@@ -35,31 +39,29 @@
   <rect x="22" y="238" width="156" height="34" rx="8" fill="#101B32"/>
   <rect x="22" y="284" width="156" height="34" rx="8" fill="#101B32"/>
 
-  <!-- stat cards -->
-  <g>
-    <rect x="230" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
-    <rect x="470" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
-    <rect x="710" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
-    <rect x="950" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
-    <rect x="230" y="30" width="220" height="2" fill="url(#topEdge)"/>
-    <rect x="470" y="30" width="220" height="2" fill="url(#topEdge)"/>
-    <rect x="710" y="30" width="220" height="2" fill="url(#topEdge)"/>
-    <rect x="950" y="30" width="220" height="2" fill="url(#topEdge)"/>
-    <rect x="252" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
-    <rect x="252" y="78" width="112" height="24" rx="6" fill="#F1F5F9"/>
-    <rect x="252" y="114" width="60" height="7" rx="3.5" fill="#22C55E"/>
-    <rect x="492" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
-    <rect x="492" y="78" width="92" height="24" rx="6" fill="#F1F5F9"/>
-    <rect x="492" y="114" width="60" height="7" rx="3.5" fill="#22C55E"/>
-    <rect x="732" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
-    <rect x="732" y="78" width="72" height="24" rx="6" fill="#F1F5F9"/>
-    <rect x="732" y="114" width="60" height="7" rx="3.5" fill="#EF4444"/>
-    <rect x="972" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
-    <rect x="972" y="78" width="102" height="24" rx="6" fill="#F1F5F9"/>
-    <rect x="972" y="114" width="60" height="7" rx="3.5" fill="#F59E0B"/>
-  </g>
+  <!-- KPI cards -->
+  <rect x="230" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
+  <rect x="470" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
+  <rect x="710" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
+  <rect x="950" y="30" width="220" height="110" rx="12" fill="url(#card)" stroke="#253552"/>
+  <rect x="230" y="30" width="220" height="2" fill="url(#topEdge)"/>
+  <rect x="470" y="30" width="220" height="2" fill="url(#topEdge)"/>
+  <rect x="710" y="30" width="220" height="2" fill="url(#topEdge)"/>
+  <rect x="950" y="30" width="220" height="2" fill="url(#topEdge)"/>
+  <rect x="252" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="252" y="78" width="112" height="24" rx="6" fill="#F1F5F9"/>
+  <rect x="252" y="114" width="60" height="7" rx="3.5" fill="#22C55E"/>
+  <rect x="492" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="492" y="78" width="92" height="24" rx="6" fill="#F1F5F9"/>
+  <rect x="492" y="114" width="60" height="7" rx="3.5" fill="#22C55E"/>
+  <rect x="732" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="732" y="78" width="72" height="24" rx="6" fill="#F1F5F9"/>
+  <rect x="732" y="114" width="60" height="7" rx="3.5" fill="#EF4444"/>
+  <rect x="972" y="54" width="82" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="972" y="78" width="102" height="24" rx="6" fill="#F1F5F9"/>
+  <rect x="972" y="114" width="60" height="7" rx="3.5" fill="#F59E0B"/>
 
-  <!-- revenue analytics -->
+  <!-- revenue area chart -->
   <rect x="230" y="170" width="620" height="290" rx="12" fill="url(#card)" stroke="#253552"/>
   <g stroke="#1C2B47">
     <path d="M260 230H830M260 290H830M260 350H830M260 410H830"/>
@@ -68,14 +70,14 @@
   <path d="M260 410 L340 370 L420 384 L500 310 L580 330 L660 270 L740 292 L820 230" fill="none" stroke="url(#rev)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="820" cy="230" r="5" fill="#22D3EE"/>
 
-  <!-- subscriber distribution donut -->
+  <!-- donut -->
   <rect x="870" y="170" width="300" height="290" rx="12" fill="url(#card)" stroke="#253552"/>
   <circle cx="1020" cy="300" r="70" fill="none" stroke="#15803d" stroke-width="26" stroke-dasharray="260 440" transform="rotate(-90 1020 300)"/>
   <circle cx="1020" cy="300" r="70" fill="none" stroke="#b91c1c" stroke-width="26" stroke-dasharray="90 610" stroke-dashoffset="-260" transform="rotate(-90 1020 300)"/>
   <circle cx="1020" cy="300" r="70" fill="none" stroke="#c2410c" stroke-width="26" stroke-dasharray="40 660" stroke-dashoffset="-350" transform="rotate(-90 1020 300)"/>
   <text x="1020" y="306" text-anchor="middle" font-size="22" font-weight="700" fill="#F1F5F9">1,284</text>
 
-  <!-- recent tables -->
+  <!-- table -->
   <rect x="230" y="480" width="940" height="130" rx="12" fill="url(#card)" stroke="#253552"/>
   <rect x="256" y="506" width="200" height="10" rx="5" fill="#94A3B8"/>
   <rect x="256" y="536" width="888" height="1" fill="#1C2B47"/>
