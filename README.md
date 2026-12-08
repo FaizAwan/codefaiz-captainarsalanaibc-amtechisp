@@ -1,2 +1,5 @@
-# codefaiz-captainarsalanaibc-amtechisp
-AM.Tech(ISP) by Aibc.captain Arsalan
+# AM.Tech(ISP)
+
+Built by **Aibc.captain Arsalan** with CodeFaiz Studio.
+
+Live website: https://smartestdeveloper.tech/captainarsalanaibc/amtechisp/

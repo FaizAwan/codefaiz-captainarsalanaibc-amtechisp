@@ -1,0 +1,75 @@
+/* ==========================================================================
+   print.css - A4 print formatting for printable module reports
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .site-header,
+  .site-footer,
+  .sidebar,
+  .topbar,
+  .toolbar,
+  .pagination,
+  .page-header__actions,
+  .no-print,
+  .modal-backdrop,
+  .toast-stack,
+  .sidebar-backdrop {
+    display: none !important;
+  }
+
+  .app-shell {
+    display: block;
+  }
+
+  .app-content {
+    padding: 0;
+    max-width: none;
+  }
+
+  .card,
+  .stat-card,
+  .table-wrap {
+    box-shadow: none;
+    border: 1px solid #999;
+  }
+
+  .table {
+    font-size: 9.5pt;
+  }
+
+  .table th,
+  .table td {
+    padding: 4pt 6pt;
+  }
+
+  .table tbody tr:hover {
+    background: none;
+  }
+
+  .table-wrap {
+    overflow: visible;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
+
+.print-only {
+  display: none;
+}

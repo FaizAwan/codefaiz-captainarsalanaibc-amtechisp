@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | ISP Suite</title>
+  <meta name="description" content="Sign in to your ISP Suite workspace as staff, technician, subscriber or super admin.">
+  <link rel="canonical" href="https://example.com/login.html">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#login-form">Skip to sign in</a>
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="login-h">
+      <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--color-secondary);margin-bottom:var(--space-4)">
+        <img src="images/logo.svg" alt="" width="28" height="28"> ISP Suite
+      </a>
+      <h1 id="login-h" style="font-size:var(--font-size-xl)">Sign in</h1>
+      <p class="muted">Choose your role, then enter your details.</p>
+
+      <div class="role-tabs" role="tablist" aria-label="Choose your role">
+        <button type="button" class="role-tab" role="tab" data-role-tab="staff" aria-selected="true">Staff</button>
+        <button type="button" class="role-tab" role="tab" data-role-tab="technician" aria-selected="false">Technician</button>
+        <button type="button" class="role-tab" role="tab" data-role-tab="subscriber" aria-selected="false">Subscriber</button>
+        <button type="button" class="role-tab" role="tab" data-role-tab="superadmin" aria-selected="false">Super Admin</button>
+      </div>
+      <p id="role-hint" class="form-hint" aria-live="polite"></p>
+
+      <form id="login-form" novalidate style="margin-top:var(--space-4)">
+        <div class="form-group">
+          <label class="form-label" for="login-username">Email or username</label>
+          <input class="form-control" id="login-username" name="username" type="text" autocomplete="username" required aria-describedby="login-username-error">
+          <span class="form-error" id="login-username-error" role="alert"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <div class="input-group">
+            <input class="form-control" id="login-password" name="password" type="password" autocomplete="current-password" required aria-describedby="login-password-error">
+            <button type="button" class="input-group__toggle" data-toggle-password="login-password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <span class="form-error" id="login-password-error" role="alert"></span>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">Sign in</button>
+      </form>
+
+      <div class="demo-box" aria-label="Demo credentials">
+        <strong>Demo logins</strong>
+        <div class="demo-box__row"><span>Staff: staff@demo.pk / staff123</span><button type="button" class="btn btn--outline btn--sm" data-fill-demo="staff">Fill</button></div>
+        <div class="demo-box__row"><span>Technician: tech@demo.pk / tech123</span><button type="button" class="btn btn--outline btn--sm" data-fill-demo="technician">Fill</button></div>
+        <div class="demo-box__row"><span>Subscriber: ali.raza / sub123</span><button type="button" class="btn btn--outline btn--sm" data-fill-demo="subscriber">Fill</button></div>
+        <div class="demo-box__row"><span>Super Admin: admin@platform.pk / admin123</span><button type="button" class="btn btn--outline btn--sm" data-fill-demo="superadmin">Fill</button></div>
+      </div>
+
+      <p style="margin-top:var(--space-4);font-size:var(--font-size-sm)">New ISP? <a href="signup.html">Create a business workspace</a></p>
+    </section>
+  </main>
+  <script src="js/seed.js"></script>
+  <script src="js/data-store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

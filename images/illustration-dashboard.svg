@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="Stylised ISP dashboard illustration">
+  <rect width="560" height="380" rx="18" fill="#0b1f3a"/>
+  <rect x="24" y="24" width="512" height="332" rx="12" fill="#f1f5f9"/>
+  <rect x="48" y="48" width="150" height="72" rx="8" fill="#ffffff"/>
+  <rect x="216" y="48" width="150" height="72" rx="8" fill="#ffffff"/>
+  <rect x="384" y="48" width="128" height="72" rx="8" fill="#ffffff"/>
+  <rect x="48" y="140" width="464" height="180" rx="8" fill="#ffffff"/>
+  <path d="M70 290 L150 240 L230 262 L310 200 L390 220 L470 170" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="470" cy="170" r="6" fill="#1565c0"/>
+  <rect x="62" y="62" width="40" height="8" rx="4" fill="#1565c0"/>
+  <rect x="62" y="80" width="90" height="16" rx="4" fill="#0b1f3a"/>
+</svg>

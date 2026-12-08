@@ -1,0 +1,52 @@
+/* ==========================================================================
+   responsive.css - Extra breakpoint adjustments that are not handled in
+   layout.css or components.css. Kept small: mobile-first base styles live
+   in the other files.
+   ========================================================================== */
+
+@media (max-width: 640px) {
+  .section {
+    padding-block: var(--space-6);
+  }
+
+  .hero .btn,
+  .auth-card .btn--block {
+    width: 100%;
+  }
+
+  .topbar__search {
+    display: none;
+  }
+
+  .app-content {
+    padding: var(--space-4);
+  }
+
+  .card,
+  .auth-card {
+    padding: var(--space-4);
+  }
+
+  .modal__footer .btn {
+    flex: 1;
+  }
+
+  .toast-stack {
+    left: var(--space-3);
+    right: var(--space-3);
+    max-width: none;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --content-max: 1480px;
+  }
+}
+
+/* Landscape phones: reduce vertical padding of the hero */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    padding-block: var(--space-6);
+  }
+}

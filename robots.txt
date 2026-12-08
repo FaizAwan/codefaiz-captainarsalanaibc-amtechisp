@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /subscribers.html
+Disallow: /packages.html
+Disallow: /bills.html
+Disallow: /payments.html
+Disallow: /complaints.html
+Disallow: /tenants.html
+Disallow: /super-admin.html
+Disallow: /settings.html
+
+Sitemap: https://example.com/sitemap.xml
