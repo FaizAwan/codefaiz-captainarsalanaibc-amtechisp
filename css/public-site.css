@@ -18,6 +18,7 @@
   align-items: center;
   position: relative;
   z-index: 1;
+  background-color: #0f0606;
 }
 
 /* Framed visual with a neon border and soft glow */

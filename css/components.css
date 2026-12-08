@@ -52,7 +52,7 @@
 .btn--secondary:hover { border-color: var(--color-accent); color: var(--color-text); }
 
 .btn--outline {
-  background: transparent;
+  background: #9f2828;
   border-color: var(--color-border);
   color: var(--color-text);
 }
