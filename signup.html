@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Your ISP Workspace | ISP Suite Signup</title>
+  <meta name="description" content="Register your ISP business on ISP Suite and start managing subscribers, bills and payments. Plans from PKR 6,000 per month.">
+  <link rel="canonical" href="https://example.com/signup.html">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Create Your ISP Workspace">
+  <meta property="og:description" content="Register your ISP business and start billing in minutes.">
+  <meta property="og:url" content="https://example.com/signup.html">
+  <meta property="og:image" content="images/logo.svg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Create Your ISP Workspace">
+  <meta name="twitter:description" content="Register your ISP business on ISP Suite.">
+  <meta name="twitter:image" content="images/logo.svg">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/public-site.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#signup-form">Skip to sign-up form</a>
+
+  <main class="auth-page">
+    <section class="auth-visual" aria-label="ISP Suite overview">
+      <img class="auth-visual__art" src="images/hero-network.svg" alt="" width="640" height="480" aria-hidden="true">
+      <div class="auth-visual__content">
+        <a href="index.html" style="display:inline-flex;align-items:center;gap:var(--space-2);font-weight:800;color:var(--color-text);margin-bottom:var(--space-6)">
+          <img src="images/logo.svg" alt="" width="36" height="36"> ISP Suite
+        </a>
+        <h2>Launch your ISP workspace in minutes.</h2>
+        <p class="muted">Subscribers, packages, bills, payments and complaints in one secure, isolated workspace for your business.</p>
+        <ul class="check-list" style="margin-top:var(--space-5)">
+          <li>Automated monthly bill generation</li>
+          <li>Expiry alerts for every connection</li>
+          <li>Your own private data, never shared</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <h1 style="font-size:var(--font-size-xl)">Create your workspace</h1>
+        <p class="muted">Register your ISP business. Your plan is PKR 6,000 per month.</p>
+
+        <form id="signup-form" novalidate style="margin-top:var(--space-4)">
+          <div class="form-group">
+            <label class="form-label" for="su-business">Business name</label>
+            <input class="form-control" id="su-business" type="text" autocomplete="organization" required aria-describedby="su-business-error">
+            <span class="form-error" id="su-business-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="su-owner">Owner name</label>
+            <input class="form-control" id="su-owner" type="text" autocomplete="name" required aria-describedby="su-owner-error">
+            <span class="form-error" id="su-owner-error" role="alert"></span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="su-email">Email</label>
+              <input class="form-control" id="su-email" type="email" autocomplete="email" required aria-describedby="su-email-error">
+              <span class="form-error" id="su-email-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="su-phone">Phone</label>
+              <input class="form-control" id="su-phone" type="tel" autocomplete="tel" placeholder="03XXXXXXXXX" required aria-describedby="su-phone-error">
+              <span class="form-error" id="su-phone-error" role="alert"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="su-city">City</label>
+              <input class="form-control" id="su-city" type="text" autocomplete="address-level2" required aria-describedby="su-city-error">
+              <span class="form-error" id="su-city-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="su-plan">Plan</label>
+              <select class="form-control" id="su-plan" required aria-describedby="su-plan-error">
+                <option value="">Select a plan</option>
+                <option value="plan-saas-monthly">ISP Management Monthly - PKR 6,000 / month</option>
+              </select>
+              <span class="form-error" id="su-plan-error" role="alert"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="su-password">Password</label>
+            <div class="input-group">
+              <input class="form-control" id="su-password" type="password" autocomplete="new-password" required aria-describedby="su-password-error su-password-hint">
+              <button type="button" class="input-group__toggle" data-toggle-password="su-password" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+            <span class="form-hint" id="su-password-hint">At least 8 characters.</span>
+            <span class="form-error" id="su-password-error" role="alert"></span>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Create workspace</button>
+        </form>
+
+        <p style="margin-top:var(--space-4);font-size:var(--font-size-sm)">Already registered? <a href="login.html">Sign in</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/seed.js"></script>
+  <script src="js/data-store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

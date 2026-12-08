@@ -18,7 +18,6 @@
   align-items: center;
   position: relative;
   z-index: 1;
-  background-color: #0f0606;
 }
 
 /* Framed visual with a neon border and soft glow */
@@ -112,4 +111,86 @@
   height: 10px;
   border-radius: 50%;
   background: #334E7A;
+}
+
+/* Page intro band used on inner public pages (about, features, services, contact) */
+.page-intro {
+  padding-block: clamp(var(--space-6), 6vw, var(--space-8)) var(--space-5);
+  text-align: left;
+}
+.page-intro h1 {
+  font-size: var(--font-size-2xl);
+  max-width: 22ch;
+  background: linear-gradient(180deg, #FFFFFF 0%, #CBD5E1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.page-intro p {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+  max-width: 62ch;
+}
+
+/* Feature block: alternating text and visual rows */
+.feature-row {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--color-border-soft);
+}
+.feature-row:last-child { border-bottom: 0; }
+.feature-row__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-soft);
+  color: var(--color-accent);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  display: grid;
+  place-items: center;
+  margin-bottom: var(--space-3);
+}
+
+/* Contact form layout */
+.contact-grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: start;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.contact-info__item {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  color: var(--color-text-muted);
+}
+.contact-info__icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  display: grid;
+  place-items: center;
+}
+
+/* Signup form panel */
+.form-card {
+  background: var(--color-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-6);
 }
