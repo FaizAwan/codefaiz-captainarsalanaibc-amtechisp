@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Glowing fiber optic network lines connecting nodes beside an analytics dashboard">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Fiber optic network connecting data center servers, routers and an analytics dashboard">
   <defs>
-    <radialGradient id="bg" cx="70%" cy="20%" r="80%">
-      <stop offset="0" stop-color="#14213D"/>
+    <radialGradient id="bg" cx="70%" cy="18%" r="85%">
+      <stop offset="0" stop-color="#16264A"/>
+      <stop offset="0.6" stop-color="#0B1224"/>
       <stop offset="1" stop-color="#070B18"/>
     </radialGradient>
     <linearGradient id="fiber" x1="0" y1="0" x2="1" y2="0">
@@ -9,23 +10,36 @@
       <stop offset="0.6" stop-color="#22D3EE"/>
       <stop offset="1" stop-color="#A855F7"/>
     </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14213D"/>
+      <stop offset="1" stop-color="#101B32"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
+
   <rect width="640" height="480" rx="18" fill="url(#bg)"/>
-  <!-- fiber routes -->
-  <g fill="none" stroke="url(#fiber)" stroke-width="2" filter="url(#glow)" opacity="0.9">
-    <path d="M40 360 C 150 300, 200 220, 320 230 S 500 140, 600 110"/>
-    <path d="M30 150 C 140 170, 240 90, 340 120 S 520 260, 610 300"/>
-    <path d="M90 440 C 180 380, 280 380, 360 330 S 520 400, 620 380"/>
-    <path d="M160 40 C 220 120, 300 160, 320 230 S 380 330, 380 420"/>
+
+  <!-- subtle grid for depth -->
+  <g stroke="#253552" stroke-width="1" opacity="0.35">
+    <path d="M0 96H640M0 192H640M0 288H640M0 384H640"/>
+    <path d="M107 0V480M213 0V480M320 0V480M427 0V480M533 0V480"/>
   </g>
-  <!-- nodes -->
-  <g filter="url(#glow)">
+
+  <!-- fiber routes -->
+  <g fill="none" stroke="url(#fiber)" stroke-width="2.2" stroke-linecap="round" filter="url(#soft)" opacity="0.9">
+    <path d="M40 360 C150 300 200 220 320 230 S500 140 600 110"/>
+    <path d="M30 150 C140 170 240 90 340 120 S520 260 610 300"/>
+    <path d="M90 440 C180 380 280 380 360 330 S520 400 620 380"/>
+    <path d="M160 40 C220 120 300 160 320 230 S380 330 380 420"/>
+  </g>
+
+  <!-- network nodes -->
+  <g filter="url(#soft)">
     <circle cx="40" cy="360" r="5" fill="#22D3EE"/>
-    <circle cx="320" cy="230" r="7" fill="#3B82F6"/>
+    <circle cx="320" cy="230" r="8" fill="#3B82F6"/>
     <circle cx="600" cy="110" r="5" fill="#A855F7"/>
     <circle cx="30" cy="150" r="4" fill="#22D3EE"/>
     <circle cx="340" cy="120" r="5" fill="#3B82F6"/>
@@ -35,11 +49,34 @@
     <circle cx="620" cy="380" r="4" fill="#A855F7"/>
     <circle cx="160" cy="40" r="4" fill="#22D3EE"/>
   </g>
-  <!-- floating dashboard panel -->
+
+  <!-- server rack (data center) -->
   <g>
-    <rect x="200" y="290" width="300" height="150" rx="12" fill="#101B32" fill-opacity="0.85" stroke="#253552"/>
-    <rect x="218" y="308" width="80" height="10" rx="5" fill="#3B82F6"/>
-    <rect x="218" y="330" width="120" height="22" rx="6" fill="#14213D"/>
-    <path d="M218 420 L270 398 L320 408 L370 370 L420 382 L478 344" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+    <rect x="58" y="206" width="96" height="150" rx="8" fill="url(#panel)" stroke="#253552"/>
+    <rect x="70" y="222" width="72" height="18" rx="3" fill="#080F20" stroke="#1C2B47"/>
+    <rect x="70" y="248" width="72" height="18" rx="3" fill="#080F20" stroke="#1C2B47"/>
+    <rect x="70" y="274" width="72" height="18" rx="3" fill="#080F20" stroke="#1C2B47"/>
+    <rect x="70" y="300" width="72" height="18" rx="3" fill="#080F20" stroke="#1C2B47"/>
+    <circle cx="80" cy="231" r="2.5" fill="#22C55E"/>
+    <circle cx="80" cy="257" r="2.5" fill="#22D3EE"/>
+    <circle cx="80" cy="283" r="2.5" fill="#22C55E"/>
+    <circle cx="80" cy="309" r="2.5" fill="#3B82F6"/>
+  </g>
+
+  <!-- router -->
+  <g>
+    <rect x="232" y="390" width="180" height="46" rx="10" fill="url(#panel)" stroke="#253552"/>
+    <circle cx="252" cy="413" r="4" fill="#22C55E"/>
+    <circle cx="270" cy="413" r="4" fill="#22D3EE"/>
+    <rect x="300" y="406" width="100" height="14" rx="4" fill="#080F20" stroke="#1C2B47"/>
+  </g>
+
+  <!-- floating analytics panel -->
+  <g>
+    <rect x="352" y="286" width="250" height="150" rx="14" fill="#101B32" fill-opacity="0.92" stroke="#253552"/>
+    <rect x="372" y="306" width="90" height="9" rx="4.5" fill="#3B82F6"/>
+    <rect x="372" y="326" width="130" height="20" rx="5" fill="#14213D"/>
+    <path d="M372 418 L414 396 L452 404 L494 366 L534 376 L580 340" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft)"/>
+    <circle cx="580" cy="340" r="4.5" fill="#22D3EE"/>
   </g>
 </svg>
