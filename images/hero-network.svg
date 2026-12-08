@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Glowing fiber optic network lines connecting nodes beside an analytics dashboard">
+  <defs>
+    <radialGradient id="bg" cx="70%" cy="20%" r="80%">
+      <stop offset="0" stop-color="#14213D"/>
+      <stop offset="1" stop-color="#070B18"/>
+    </radialGradient>
+    <linearGradient id="fiber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.6" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="480" rx="18" fill="url(#bg)"/>
+  <!-- fiber routes -->
+  <g fill="none" stroke="url(#fiber)" stroke-width="2" filter="url(#glow)" opacity="0.9">
+    <path d="M40 360 C 150 300, 200 220, 320 230 S 500 140, 600 110"/>
+    <path d="M30 150 C 140 170, 240 90, 340 120 S 520 260, 610 300"/>
+    <path d="M90 440 C 180 380, 280 380, 360 330 S 520 400, 620 380"/>
+    <path d="M160 40 C 220 120, 300 160, 320 230 S 380 330, 380 420"/>
+  </g>
+  <!-- nodes -->
+  <g filter="url(#glow)">
+    <circle cx="40" cy="360" r="5" fill="#22D3EE"/>
+    <circle cx="320" cy="230" r="7" fill="#3B82F6"/>
+    <circle cx="600" cy="110" r="5" fill="#A855F7"/>
+    <circle cx="30" cy="150" r="4" fill="#22D3EE"/>
+    <circle cx="340" cy="120" r="5" fill="#3B82F6"/>
+    <circle cx="610" cy="300" r="5" fill="#A855F7"/>
+    <circle cx="90" cy="440" r="4" fill="#22D3EE"/>
+    <circle cx="360" cy="330" r="5" fill="#3B82F6"/>
+    <circle cx="620" cy="380" r="4" fill="#A855F7"/>
+    <circle cx="160" cy="40" r="4" fill="#22D3EE"/>
+  </g>
+  <!-- floating dashboard panel -->
+  <g>
+    <rect x="200" y="290" width="300" height="150" rx="12" fill="#101B32" fill-opacity="0.85" stroke="#253552"/>
+    <rect x="218" y="308" width="80" height="10" rx="5" fill="#3B82F6"/>
+    <rect x="218" y="330" width="120" height="22" rx="6" fill="#14213D"/>
+    <path d="M218 420 L270 398 L320 408 L370 370 L420 382 L478 344" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+  </g>
+</svg>

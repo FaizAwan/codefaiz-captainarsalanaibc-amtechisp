@@ -1,9 +1,29 @@
 /* ==========================================================================
-   responsive.css - Extra breakpoint adjustments that are not handled in
-   layout.css or components.css. Kept small: mobile-first base styles live
-   in the other files.
+   responsive.css - Breakpoint adjustments for the neon layout. Mobile-first
+   base styles live in the other files; this file only overrides where a
+   screen size needs something different.
    ========================================================================== */
 
+/* Tablet: auth splits into a stacked layout */
+@media (max-width: 960px) {
+  .auth-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .auth-visual {
+    min-height: 260px;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border-soft);
+    padding: var(--space-5);
+  }
+  .auth-visual__art {
+    opacity: 0.45;
+  }
+  .hero h1 {
+    max-width: none;
+  }
+}
+
+/* Phones */
 @media (max-width: 640px) {
   .section {
     padding-block: var(--space-6);
@@ -14,7 +34,16 @@
     width: 100%;
   }
 
+  .topbar {
+    padding-inline: var(--space-3);
+    gap: var(--space-3);
+  }
+
   .topbar__search {
+    display: none;
+  }
+
+  .user-chip > div {
     display: none;
   }
 
@@ -27,6 +56,10 @@
     padding: var(--space-4);
   }
 
+  .auth-card {
+    padding: var(--space-5);
+  }
+
   .modal__footer .btn {
     flex: 1;
   }
@@ -36,8 +69,17 @@
     right: var(--space-3);
     max-width: none;
   }
+
+  /* Floating cards would overflow a narrow hero: keep them inside the frame */
+  .float-card--a { left: 4%; top: 4%; }
+  .float-card--b { right: 4%; bottom: 4%; }
+  .float-card {
+    font-size: 11px;
+    padding: var(--space-2) var(--space-3);
+  }
 }
 
+/* Large screens */
 @media (min-width: 1600px) {
   :root {
     --content-max: 1480px;

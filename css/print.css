@@ -1,5 +1,6 @@
 /* ==========================================================================
-   print.css - A4 print formatting for printable module reports
+   print.css - A4 print formatting for printable module reports.
+   Dark theme is removed so reports print cleanly on white paper.
    ========================================================================== */
 @media print {
   @page {
@@ -27,7 +28,8 @@
     display: none !important;
   }
 
-  .app-shell {
+  .app-shell,
+  .app-shell--collapsed {
     display: block;
   }
 
@@ -38,18 +40,28 @@
 
   .card,
   .stat-card,
-  .table-wrap {
+  .table-wrap,
+  .glass {
     box-shadow: none;
     border: 1px solid #999;
+    background: #fff;
+    backdrop-filter: none;
   }
 
   .table {
     font-size: 9.5pt;
+    color: #000;
   }
 
   .table th,
   .table td {
     padding: 4pt 6pt;
+    border-color: #ccc;
+  }
+
+  .table th {
+    background: #f1f5f9;
+    color: #000;
   }
 
   .table tbody tr:hover {
@@ -58,6 +70,12 @@
 
   .table-wrap {
     overflow: visible;
+  }
+
+  .badge {
+    border: 1px solid #666;
+    background: none !important;
+    color: #000 !important;
   }
 
   a {

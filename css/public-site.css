@@ -1,6 +1,61 @@
 /* ==========================================================================
-   public-site.css - Extra styles for marketing pages (lists, tables, FAQ)
+   public-site.css - Marketing page extras: hero visual, network art frame,
+   product mockup, check lists, FAQ and breadcrumbs.
    ========================================================================== */
+
+.split {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+}
+
+/* Hero: text left, visual right */
+.hero__grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Framed visual with a neon border and soft glow */
+.visual-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(34, 211, 238, 0.22);
+  box-shadow: var(--shadow-lg), var(--glow-cyan);
+  background: var(--color-sidebar);
+}
+.visual-frame img,
+.visual-frame svg {
+  width: 100%;
+  height: auto;
+}
+
+/* Floating mini-cards over the hero visual (glass) */
+.float-card {
+  position: absolute;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--color-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-glass-border);
+  box-shadow: var(--shadow-md);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+.float-card strong {
+  display: block;
+  font-size: var(--font-size-lg);
+  color: var(--color-accent);
+}
+.float-card--a { top: 8%; left: -4%; }
+.float-card--b { bottom: 10%; right: -2%; }
+
 .check-list {
   list-style: none;
   padding: 0;
@@ -9,6 +64,7 @@
 .check-list li {
   padding: var(--space-2) 0 var(--space-2) var(--space-6);
   position: relative;
+  color: var(--color-text-muted);
 }
 .check-list li::before {
   content: "\2713";
@@ -18,25 +74,41 @@
   font-weight: 700;
 }
 
-.split {
-  display: grid;
-  gap: var(--space-6);
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  align-items: center;
-}
-
-.faq-item {
-  border-bottom: 1px solid var(--color-border-soft);
-  padding: var(--space-4) 0;
-}
-.faq-item summary {
-  cursor: pointer;
-  font-weight: 600;
-  color: var(--color-secondary);
-}
-
 .breadcrumb {
   font-size: var(--font-size-sm);
-  color: var(--color-text-muted);
+  color: #64748B;
   margin-bottom: var(--space-3);
+}
+.breadcrumb a { color: var(--color-text-muted); }
+
+.section-head {
+  max-width: 680px;
+  margin-bottom: var(--space-6);
+}
+.section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+.section-head h2 { margin-bottom: var(--space-2); }
+
+/* Product mockup used in the "Dashboard preview" section */
+.mockup {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-2);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.mockup__bar {
+  display: flex;
+  gap: 6px;
+  padding: var(--space-2) var(--space-3);
+  background: rgba(7, 11, 24, 0.8);
+  border-bottom: 1px solid var(--color-border-soft);
+}
+.mockup__bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #334E7A;
 }

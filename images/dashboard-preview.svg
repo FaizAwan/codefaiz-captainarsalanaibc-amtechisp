@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="ISP dashboard preview with stat cards, revenue chart and expired connections panel">
+  <defs>
+    <linearGradient id="rev" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="#0B1224"/>
+  <!-- sidebar -->
+  <rect x="0" y="0" width="200" height="640" fill="#080F20"/>
+  <rect x="20" y="28" width="30" height="30" rx="7" fill="#3B82F6"/>
+  <rect x="62" y="36" width="110" height="14" rx="4" fill="#94A3B8" opacity="0.5"/>
+  <rect x="24" y="100" width="152" height="34" rx="8" fill="#1E3A6E"/>
+  <rect x="24" y="146" width="152" height="34" rx="8" fill="#101B32"/>
+  <rect x="24" y="192" width="152" height="34" rx="8" fill="#101B32"/>
+  <rect x="24" y="238" width="152" height="34" rx="8" fill="#101B32"/>
+  <!-- stat cards -->
+  <g>
+    <rect x="230" y="30" width="220" height="110" rx="12" fill="#101B32" stroke="#253552"/>
+    <rect x="470" y="30" width="220" height="110" rx="12" fill="#101B32" stroke="#253552"/>
+    <rect x="710" y="30" width="220" height="110" rx="12" fill="#101B32" stroke="#253552"/>
+    <rect x="950" y="30" width="220" height="110" rx="12" fill="#101B32" stroke="#253552"/>
+    <rect x="230" y="30" width="220" height="2" fill="#22D3EE"/>
+    <rect x="470" y="30" width="220" height="2" fill="#22D3EE"/>
+    <rect x="710" y="30" width="220" height="2" fill="#22D3EE"/>
+    <rect x="950" y="30" width="220" height="2" fill="#22D3EE"/>
+    <rect x="252" y="56" width="80" height="10" rx="5" fill="#94A3B8"/>
+    <rect x="252" y="80" width="110" height="22" rx="6" fill="#F1F5F9"/>
+    <rect x="492" y="56" width="80" height="10" rx="5" fill="#94A3B8"/>
+    <rect x="492" y="80" width="90" height="22" rx="6" fill="#F1F5F9"/>
+    <rect x="732" y="56" width="80" height="10" rx="5" fill="#94A3B8"/>
+    <rect x="732" y="80" width="70" height="22" rx="6" fill="#F1F5F9"/>
+    <rect x="972" y="56" width="80" height="10" rx="5" fill="#94A3B8"/>
+    <rect x="972" y="80" width="100" height="22" rx="6" fill="#F1F5F9"/>
+  </g>
+  <!-- revenue chart -->
+  <rect x="230" y="170" width="620" height="290" rx="12" fill="#101B32" stroke="#253552"/>
+  <path d="M260 410 L340 370 L420 384 L500 310 L580 330 L660 270 L740 292 L820 230" fill="none" stroke="url(#rev)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M260 410 L340 370 L420 384 L500 310 L580 330 L660 270 L740 292 L820 230 L820 430 L260 430 Z" fill="#3B82F6" opacity="0.1"/>
+  <!-- donut -->
+  <rect x="870" y="170" width="300" height="290" rx="12" fill="#101B32" stroke="#253552"/>
+  <circle cx="1020" cy="300" r="70" fill="none" stroke="#15803d" stroke-width="26" stroke-dasharray="260 440" transform="rotate(-90 1020 300)"/>
+  <circle cx="1020" cy="300" r="70" fill="none" stroke="#b91c1c" stroke-width="26" stroke-dasharray="90 610" stroke-dashoffset="-260" transform="rotate(-90 1020 300)"/>
+  <circle cx="1020" cy="300" r="70" fill="none" stroke="#c2410c" stroke-width="26" stroke-dasharray="40 660" stroke-dashoffset="-350" transform="rotate(-90 1020 300)"/>
+  <!-- tables -->
+  <rect x="230" y="480" width="940" height="130" rx="12" fill="#101B32" stroke="#253552"/>
+  <rect x="256" y="506" width="200" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="256" y="536" width="888" height="1" fill="#1C2B47"/>
+  <rect x="256" y="554" width="180" height="8" rx="4" fill="#64748B"/>
+  <rect x="520" y="554" width="140" height="8" rx="4" fill="#64748B"/>
+  <rect x="760" y="554" width="120" height="8" rx="4" fill="#64748B"/>
+  <rect x="980" y="554" width="90" height="8" rx="4" fill="#22C55E"/>
+</svg>
